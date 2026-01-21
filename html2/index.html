@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hashem Fihan – HTML Portfolio</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+    header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    h1 { color: #2c3e50; }
+    section { margin-bottom: 50px; }
+    h2 { color: #34495e; border-bottom: 2px solid #2c3e50; padding-bottom: 5px; }
+
+    /* Grid for media */
+    .media-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+    }
+    .media-grid img, .media-grid video, .media-grid audio {
+        width: 100%;
+        border-radius: 8px;
+    }
+    .media-grid img:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s;
+    }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    table, th, td { border: 1px solid #555; padding: 10px; }
+    th { background-color: #2c3e50; color: white; }
+
+    ul { list-style-type: square; margin-top: 10px; }
+    form { background-color: #eee; padding: 15px; border-radius: 8px; max-width: 400px; margin: auto; }
+    input, textarea { width: 100%; margin: 5px 0 10px 0; padding: 8px; }
+    button { padding: 10px 15px; background-color: #2c3e50; color: white; border: none; cursor: pointer; }
+    button:hover { background-color: #34495e; }
+
+    a { color: #2980b9; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Hashem Fihan – HTML Portfolio</h1>
+    <p>Ein Beispielprojekt, das meine Fähigkeiten in HTML demonstriert</p>
+</header>
+
+<section>
+    <h2>Bildergalerie</h2>
+    <div class="media-grid">
+        <img src="bilder/1.jpj.webp" alt="Bild 1">
+        <img src="bilder/2.jpeg" alt="Bild 2">
+        <img src="bilder/3.jpeg" alt="Bild 3">
+        <img src="bilder/4.jpeg" alt="Bild 4">
+        <img src="bilder/5.jpeg" alt="Bild 5">
+        <img src="bilder/6.jpeg" alt="Bild 6">
+        <img src="bilder/7.jpeg" alt="Bild 7">
+        <img src="bilder/8.jpeg" alt="Bild 8">
+        <img src="bilder/9.jpeg" alt="Bild 9">
+        <img src="bilder/11.jpeg" alt="Bild 11">
+        <img src="bilder/12.jpeg" alt="Bild 12">
+    </div>
+</section>
+
+<section>
+    <h2>Video</h2>
+    <div class="media-grid">
+        <video controls>
+            <source src="videos/video1.mp4" type="video/mp4">
+            Ihr Browser unterstützt das Video-Tag nicht.
+        </video>
+    </div>
+</section>
+
+<section>
+    <h2>Audio</h2>
+    <div class="media-grid">
+        <audio controls>
+            <source src="audio/audio1.mp3" type="audio/mpeg">
+            Ihr Browser unterstützt das Audio-Tag nicht.
+        </audio>
+    </div>
+</section>
+
+<section>
+    <h2>Liste von Fähigkeiten</h2>
+    <ul>
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript Grundlagen</li>
+        <li>Webentwicklung & Design</li>
+        <li>Responsive Layouts</li>
+        <li>Git & GitHub</li>
+        <li>Audio- und Videointegration</li>
+        <li>Tabellen & Formulare</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Tabelle: Projekte</h2>
+    <table>
+        <tr>
+            <th>Projekt</th>
+            <th>Technologie</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>Lebenslauf Webseite</td>
+            <td>HTML, CSS</td>
+            <td>Abgeschlossen</td>
+        </tr>
+        <tr>
+            <td>Portfolio Projekt</td>
+            <td>HTML, CSS, JS</td>
+            <td>Laufend</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Kontaktformular</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Ihr Name">
+
+        <label for="email">E-Mail:</label>
+        <input type="email" id="email" name="email" placeholder="Ihre E-Mail">
+
+        <label for="message">Nachricht:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Ihre Nachricht"></textarea>
+
+        <button type="submit">Absenden</button>
+    </form>
+</section>
+
+<section>
+    <h2>Externe Links</h2>
+    <ul>
+        <li><a href="https://github.com/hashem585345" target="_blank">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/hashem-fihan" target="_blank">LinkedIn</a></li>
+    </ul>
+</section>
+
+</body>
+</html>
